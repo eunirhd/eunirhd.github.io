@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>미디어 영상이 만들어내는 공감과 위로</title>
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/scene1.css">
+  <link rel="stylesheet" href="css/scene2.css">
+  <link rel="stylesheet" href="css/scene3.css">
+</head>
+<body>
+  <main class="scene-stack">
+    <section class="scene-section scene-one" id="scene-one" aria-label="장면 1">
+      <div class="hero-section">
+        <div class="film-container" aria-hidden="true">
+          <div class="film-row film-row-top">
+            <div class="film-track film-track-right">
+              <img src="images/scene1/film-01.webp" alt="">
+              <img src="images/scene1/film-01.webp" alt="">
+              <img src="images/scene1/film-01.webp" alt="">
+              <img src="images/scene1/film-01.webp" alt="">
+            </div>
+          </div>
+          <div class="film-row film-row-middle">
+            <div class="film-track film-track-left">
+              <img src="images/scene1/film-02.webp" alt="">
+              <img src="images/scene1/film-02.webp" alt="">
+              <img src="images/scene1/film-02.webp" alt="">
+              <img src="images/scene1/film-02.webp" alt="">
+            </div>
+          </div>
+          <div class="film-row film-row-bottom">
+            <div class="film-track film-track-right">
+              <img src="images/scene1/film-03.webp" alt="">
+              <img src="images/scene1/film-03.webp" alt="">
+              <img src="images/scene1/film-03.webp" alt="">
+              <img src="images/scene1/film-03.webp" alt="">
+            </div>
+          </div>
+        </div>
+        <div class="hero-overlay" aria-hidden="true"></div>
+        <h1 class="hero-title">왜 우리는 미디어 영상을 보며 ‘내 이야기 같다’고 느낄까?</h1>
+      </div>
+    </section>
+
+    <section class="scene-section scene-two" id="scene-two" aria-label="장면 2">
+      <div class="media-scene">
+        <header class="scene-heading">
+          <p>일상 속에 자리 잡은 미디어 영상</p>
+          <h1>우리는 얼마나 자주 미디어 영상을 보고 있을까?</h1>
+        </header>
+
+        <nav class="media-tabs" aria-label="미디어 이용 현황">
+          <span class="tab-indicator" aria-hidden="true"></span>
+          <button class="menu-button is-active" id="tab-ott" type="button" aria-controls="panel-ott" aria-pressed="true" data-panel="panel-ott">OTT 이용률</button>
+          <button class="menu-button" id="tab-time" type="button" aria-controls="panel-time" aria-pressed="false" data-panel="panel-time">시청시간</button>
+          <button class="menu-button" id="tab-device" type="button" aria-controls="panel-device" aria-pressed="false" data-panel="panel-device">이용 기기</button>
+        </nav>
+
+        <section class="content-panel ott-content is-active" id="panel-ott" aria-labelledby="tab-ott" aria-hidden="false">
+          <div class="ott-copy">
+            <p class="section-number">01 / OTT 이용률</p>
+            <p class="ott-rate"><span class="ott-rate-value"><span class="ott-rate-counter">0.0</span><span class="ott-rate-reserve" aria-hidden="true">89.1</span></span><span class="ott-rate-unit">%</span></p>
+            <h2>이미 일상의 일부가 된 미디어 영상</h2>
+            <p class="ott-description">전국 10세 이상 6,554명을 대상으로 한 조사에서 OTT 이용률은 89.1%로 나타났습니다. 약 10명 중 9명이 OTT를 이용하고 있는 셈입니다.</p>
+          </div>
+          <img class="ott-image" src="images/scene2/ott.webp" alt="OTT 서비스가 표시된 모니터와 필름">
+        </section>
+
+        <section class="content-panel time-panel" id="panel-time" aria-labelledby="tab-time" aria-hidden="true">
+          <div class="time-content">
+            <h2>02 / 하루 평균 OTT 이용 시간</h2>
+            <div class="time-stats">
+              <div class="time-stat">
+                <p>주중</p>
+                <strong><span class="time-value"><span class="time-value-counter" data-target="101">101</span><span class="time-value-reserve" aria-hidden="true">101</span></span>분</strong>
+                <div class="bar"><span class="time-bar-fill" data-target="78.90625"></span></div>
+              </div>
+              <div class="time-stat">
+                <p>주말</p>
+                <strong><span class="time-value"><span class="time-value-counter" data-target="128">128</span><span class="time-value-reserve" aria-hidden="true">128</span></span>분</strong>
+                <div class="bar"><span class="time-bar-fill" data-target="100"></span></div>
+              </div>
+            </div>
+            <div class="time-description">
+              <h3>영상과 함께 흘러가는 우리의 시간</h3>
+              <p>하루 평균 약 2시간을 OTT와 함께 보내며, 주말에는 주중보다 평균 27분 더 이용합니다.</p>
+            </div>
+          </div>
+          <div class="clock-visual">
+            <img src="images/scene2/clock-base.webp" alt="시계 본체">
+            <svg class="clock-hands" viewBox="0 0 2048 1152" aria-hidden="true">
+              <g class="clock-second-hand" data-degrees="1440" transform="rotate(0 1024 576)">
+                <path d="M 1024 576 L 1024 386" fill="none" stroke="#9e5443" stroke-width="4" stroke-linecap="butt" />
+              </g>
+              <g class="clock-hour-hand" data-degrees="60" transform="rotate(0 1024 576)">
+                <path d="M 1010 576 L 1017 426 L 1031 426 L 1038 576 Z" fill="#392820" />
+              </g>
+              <g class="clock-minute-hand" data-degrees="720" transform="rotate(0 1024 576)">
+                <path d="M 1024 576 L 1024 380" fill="none" stroke="#392820" stroke-width="10" stroke-linecap="butt" />
+              </g>
+              <circle cx="1024" cy="576" r="10" fill="#392820" />
+            </svg>
+          </div>
+        </section>
+
+        <section class="content-panel device-content" id="panel-device" aria-labelledby="tab-device" aria-hidden="true">
+          <div class="device-stat">
+            <p class="stat-label">03 / 스마트폰 이용률</p>
+            <p class="stat-value"><span class="device-rate-value"><span class="device-rate-counter">91.7</span><span class="device-rate-reserve" aria-hidden="true">91.7</span></span><span class="device-rate-unit">%</span></p>
+            <h2>언제 어디서나, 손안의 작은 영화관</h2>
+            <p class="stat-description">스마트폰을 통한 이용이 91.7%로 가장 높게 나타났습니다.<br>이제 영상은 특정한 장소를 벗어나 일상 곳곳에서 자연스럽게<br>접하는 콘텐츠가 되었습니다.</p>
+          </div>
+          <div class="device-visual">
+            <div class="phone phone-one"><img src="images/scene2/phone-1.webp" alt="넷플릭스 스마트폰 화면"></div>
+            <div class="phone phone-two"><img src="images/scene2/phone-2.webp" alt="티빙 스마트폰 화면"></div>
+            <div class="phone phone-three"><img src="images/scene2/phone-3.webp" alt="디즈니 플러스 스마트폰 화면"></div>
+          </div>
+        </section>
+
+        <footer class="scene-source">출처 : 한국콘텐츠진흥원, 2025 콘텐츠 이용행태 조사</footer>
+        <img class="film-frame" src="images/scene2/film-frame.webp" alt="" aria-hidden="true">
+      </div>
+    </section>
+
+    <section class="scene-section scene-three" id="scene-three" aria-label="장면 3">
+      <div class="intro-section">
+        <div class="film-frame">
+          <div class="film-perforation film-left" aria-hidden="true"></div>
+          <div class="intro-content">
+            <div class="intro-text">
+              <p>손안의 작은 화면부터 TV와 영화관까지,</p>
+              <p>우리는 일상 곳곳에서 수많은 인물과 이야기를 마주합니다.</p>
+              <p>때로는 그들의 감정과 경험에 공감하고,<br>그 공감을 통해 위로받기도 합니다.</p>
+              <p>그렇게 마주한 수많은 이야기 중에는</p>
+              <p class="highlight-text">유독 ‘내 이야기 같다’고<br>느껴지는 순간이 있습니다.</p>
+            </div>
+          </div>
+          <div class="film-perforation film-right" aria-hidden="true"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    (() => {
+      const tabs = [...document.querySelectorAll('.scene-two .menu-button')];
+      const panels = [...document.querySelectorAll('.scene-two .content-panel')];
+      const indicator = document.querySelector('.scene-two .tab-indicator');
+      const tabList = document.querySelector('.scene-two .media-tabs');
+      const ottRateCounter = document.querySelector('.scene-two .ott-rate-counter');
+      const ottImage = document.querySelector('.scene-two .ott-image');
+      const timeCounters = [...document.querySelectorAll('.scene-two .time-value-counter')];
+      const timeBarFills = [...document.querySelectorAll('.scene-two .time-bar-fill')];
+      const clockVisual = document.querySelector('.scene-two .clock-visual');
+      const clockHands = [...document.querySelectorAll('.scene-two .clock-hands [data-degrees]')];
+      const deviceRateCounter = document.querySelector('.scene-two .device-rate-counter');
+      const devicePhones = [...document.querySelectorAll('.scene-two .device-visual .phone')];
+      const deviceVisual = document.querySelector('.scene-two .device-visual');
+      const sceneTwo = document.querySelector('.scene-two');
+      let sceneTwoActivated = false;
+      let ottCountFrame = 0;
+      let timeAnimationFrame = 0;
+      let timeStartTimer = 0;
+      let deviceCountFrame = 0;
+
+      function stopOttCountUp() {
+        cancelAnimationFrame(ottCountFrame);
+        ottCountFrame = 0;
+      }
+
+      function restartOttAnimations() {
+        stopOttCountUp();
+        ottRateCounter.textContent = '0.0';
+
+        const startTime = performance.now();
+        const duration = 1600;
+        const target = 89.1;
+
+        function updateCount(now) {
+          const progress = Math.min((now - startTime) / duration, 1);
+          const easedProgress = 1 - Math.pow(1 - progress, 3);
+          ottRateCounter.textContent = (target * easedProgress).toFixed(1);
+
+          if (progress < 1) {
+            ottCountFrame = requestAnimationFrame(updateCount);
+          } else {
+            ottRateCounter.textContent = target.toFixed(1);
+            ottCountFrame = 0;
+          }
+        }
+
+        ottCountFrame = requestAnimationFrame(updateCount);
+        ottImage.classList.remove('is-fading-in');
+        void ottImage.offsetWidth;
+        ottImage.classList.add('is-fading-in');
+      }
+
+      function stopTimeAnimations() {
+        window.clearTimeout(timeStartTimer);
+        timeStartTimer = 0;
+        cancelAnimationFrame(timeAnimationFrame);
+        timeAnimationFrame = 0;
+      }
+
+      function restartTimeAnimations() {
+        stopTimeAnimations();
+        setClockHands(0);
+        timeCounters.forEach((counter) => {
+          counter.textContent = '0';
+        });
+        timeBarFills.forEach((fill) => {
+          fill.style.width = '0%';
+        });
+
+        clockVisual.classList.remove('is-fading-in');
+        void clockVisual.offsetWidth;
+        clockVisual.classList.add('is-fading-in');
+
+        timeStartTimer = window.setTimeout(() => {
+          const startTime = performance.now();
+          const duration = 2400;
+
+          function updateTime(now) {
+            const progress = Math.min((now - startTime) / duration, 1);
+            const easedProgress = 1 - Math.pow(1 - progress, 3);
+
+            timeCounters.forEach((counter) => {
+              const target = Number(counter.dataset.target);
+              counter.textContent = String(Math.round(target * easedProgress));
+            });
+            timeBarFills.forEach((fill) => {
+              const target = Number(fill.dataset.target);
+              fill.style.width = `${target * easedProgress}%`;
+            });
+            setClockHands(easedProgress);
+
+            if (progress < 1) {
+              timeAnimationFrame = requestAnimationFrame(updateTime);
+            } else {
+              timeCounters.forEach((counter) => {
+                counter.textContent = counter.dataset.target;
+              });
+              timeBarFills.forEach((fill) => {
+                fill.style.width = `${fill.dataset.target}%`;
+              });
+              setClockHands(1);
+              timeAnimationFrame = 0;
+            }
+          }
+
+          timeAnimationFrame = requestAnimationFrame(updateTime);
+        }, 800);
+      }
+
+      function setClockHands(progress) {
+        clockHands.forEach((hand) => {
+          const degrees = Number(hand.dataset.degrees) * progress;
+          hand.setAttribute('transform', `rotate(${degrees} 1024 576)`);
+        });
+      }
+
+      function stopDeviceAnimations() {
+        cancelAnimationFrame(deviceCountFrame);
+        deviceCountFrame = 0;
+        devicePhones.forEach((phone) => phone.classList.remove('is-entering'));
+      }
+
+      function restartDeviceAnimations() {
+        stopDeviceAnimations();
+        deviceRateCounter.textContent = '0.0';
+
+        const startTime = performance.now();
+        const duration = 1600;
+        const target = 91.7;
+
+        function updateCount(now) {
+          const progress = Math.min((now - startTime) / duration, 1);
+          const easedProgress = 1 - Math.pow(1 - progress, 3);
+          deviceRateCounter.textContent = (target * easedProgress).toFixed(1);
+
+          if (progress < 1) {
+            deviceCountFrame = requestAnimationFrame(updateCount);
+          } else {
+            deviceRateCounter.textContent = target.toFixed(1);
+            deviceCountFrame = 0;
+          }
+        }
+
+        void deviceVisual.offsetWidth;
+        devicePhones.forEach((phone) => phone.classList.add('is-entering'));
+        deviceCountFrame = requestAnimationFrame(updateCount);
+      }
+
+      function startPanelAnimation(panelId) {
+        if (panelId === 'panel-ott') {
+          stopTimeAnimations();
+          stopDeviceAnimations();
+          restartOttAnimations();
+        } else if (panelId === 'panel-time') {
+          stopOttCountUp();
+          stopDeviceAnimations();
+          restartTimeAnimations();
+        } else {
+          stopOttCountUp();
+          stopTimeAnimations();
+          restartDeviceAnimations();
+        }
+      }
+
+      function activateSceneTwo(panelId = 'panel-ott') {
+        if (sceneTwoActivated) return;
+        sceneTwoActivated = true;
+        startPanelAnimation(panelId);
+      }
+
+      function updateIndicator() {
+        const activeTab = tabs.find((tab) => tab.getAttribute('aria-pressed') === 'true');
+        const offset = activeTab.getBoundingClientRect().left - tabList.getBoundingClientRect().left;
+        indicator.style.transform = `translateX(${offset}px)`;
+      }
+
+      tabs.forEach((tab) => {
+        tab.addEventListener('click', () => {
+          if (tab.getAttribute('aria-pressed') === 'true') {
+            activateSceneTwo();
+            return;
+          }
+
+          tabs.forEach((item) => {
+            const isActive = item === tab;
+            item.classList.toggle('is-active', isActive);
+            item.setAttribute('aria-pressed', String(isActive));
+          });
+
+          panels.forEach((panel) => {
+            const isActive = panel.id === tab.dataset.panel;
+            panel.classList.toggle('is-active', isActive);
+            panel.setAttribute('aria-hidden', String(!isActive));
+          });
+
+          if (sceneTwoActivated) {
+            startPanelAnimation(tab.dataset.panel);
+          } else {
+            activateSceneTwo(tab.dataset.panel);
+          }
+
+          updateIndicator();
+        });
+      });
+
+      window.addEventListener('resize', updateIndicator);
+      updateIndicator();
+
+      const sceneSections = [...document.querySelectorAll('.scene-section')];
+      const visibleScenes = new Set();
+      let nextSceneIndex = 0;
+      let sceneQueueTimer = 0;
+
+      function activateNextScene() {
+        const scene = sceneSections[nextSceneIndex];
+        if (!scene || !visibleScenes.has(scene)) return;
+
+        // Stagger scenes that are visible together on tall viewports.
+        if (nextSceneIndex > 0) {
+          const sceneTop = scene.getBoundingClientRect().top + window.scrollY;
+          const maxScroll = Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
+          const scrollGate = Math.min(sceneTop - scene.clientHeight * 0.1, maxScroll * (nextSceneIndex / sceneSections.length));
+          if (window.scrollY < scrollGate) return;
+        }
+
+        scene.classList.add('is-activated');
+        if (scene === sceneTwo) activateSceneTwo();
+        observer.unobserve(scene);
+        nextSceneIndex += 1;
+
+        window.clearTimeout(sceneQueueTimer);
+        if (nextSceneIndex < sceneSections.length) {
+          sceneQueueTimer = window.setTimeout(activateNextScene, 500);
+        }
+      }
+
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting && entry.intersectionRatio >= 0.25) {
+            visibleScenes.add(entry.target);
+          } else {
+            visibleScenes.delete(entry.target);
+          }
+        });
+        activateNextScene();
+      }, { threshold: 0.25 });
+
+      sceneSections.forEach((scene) => {
+        observer.observe(scene);
+      });
+      window.addEventListener('scroll', activateNextScene, { passive: true });
+      window.addEventListener('resize', activateNextScene);
+    })();
+  </script>
+</body>
+</html>

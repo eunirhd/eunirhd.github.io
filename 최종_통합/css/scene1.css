@@ -1,0 +1,27 @@
+.scene-one { background: #0c0401; }
+.scene-one .hero-section { position: relative; width: 100%; max-width: 1920px; aspect-ratio: 16 / 9; margin: 0 auto; overflow: hidden; isolation: isolate; container-type: inline-size; background: #0c0401; }
+.scene-one .film-container { position: absolute; inset: 0; z-index: 0; }
+.scene-one .film-row { position: absolute; width: 272%; aspect-ratio: 2048 / 195; transform-origin: left center; }
+.scene-one .film-row-top { left: -35.5%; top: -9.5%; transform: rotate(3deg); }
+.scene-one .film-row-middle { width: 302%; left: -38.5%; top: 26.8%; transform: rotate(-1.5deg); }
+.scene-one .film-row-bottom { left: -12.2%; top: 60.5%; }
+.scene-one .film-track { position: absolute; top: 0; display: flex; width: 400%; animation-duration: 67.96875s; animation-timing-function: linear; animation-iteration-count: infinite; animation-play-state: paused; }
+.scene-one .film-track img { display: block; flex: 0 0 25%; width: 25%; max-width: none; height: auto; }
+.scene-one .film-track img + img { margin-left: -3.759765625%; }
+.scene-one .film-track-right { left: 0; animation-name: scene-one-film-right; }
+.scene-one .film-track-left { left: 0; animation-name: scene-one-film-left; animation-duration: 75.4453125s; }
+.scene-one.is-activated .film-track { animation-play-state: running; }
+@keyframes scene-one-film-right {
+  from { transform: translateX(-21.240234375%); }
+  to { transform: translateX(0); }
+}
+@keyframes scene-one-film-left {
+  from { transform: translateX(0); }
+  to { transform: translateX(-21.240234375%); }
+}
+.scene-one .hero-overlay { position: absolute; inset: 0; z-index: 1; background: rgba(12, 4, 1, 0.72); }
+.scene-one .hero-title { position: absolute; z-index: 2; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 96%; margin: 0; text-align: center; color: #f5f0ea; font-size: clamp(12px, 2.708333vw, 52px); font-size: 2.708333cqw; font-weight: 700; line-height: 1.3; letter-spacing: -0.025em; opacity: 0; }
+.scene-one.is-activated .hero-title { animation: scene-one-title-fade-in 2s ease 1.5s forwards; }
+@keyframes scene-one-title-fade-in {
+  to { opacity: 1; }
+}
