@@ -1,0 +1,186 @@
+.scene-six-track {
+  position: relative;
+  height: 600vh;
+  view-timeline-name: --scene-six-progress;
+  view-timeline-axis: block;
+  background: #1c1411;
+}
+.scene-six-trigger {
+  position: absolute;
+  z-index: 0;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  opacity: 0;
+  pointer-events: none;
+}
+.scene-six-frame {
+  position: sticky;
+  z-index: 1;
+  top: 0;
+  width: 100%;
+  max-width: 1920px;
+  aspect-ratio: 16 / 9;
+  margin: 0 auto;
+  overflow: hidden;
+  background: #1c1411;
+  container-type: inline-size;
+}
+.scene-six-frame .empathy-heading {
+  position: absolute;
+  top: 16.7%;
+  left: 0;
+  width: 100%;
+  text-align: center;
+  z-index: 2;
+  opacity: 0;
+  animation: scene-six-heading-appear 1.5s ease-out both;
+  animation-play-state: paused;
+}
+.scene-six-frame .section-label {
+  font-size: 1.46cqw;
+  font-weight: 500;
+  color: #a67565;
+  line-height: 1.4;
+  margin-bottom: 0.55cqw;
+}
+.scene-six-frame .empathy-heading h1 {
+  font-size: 2.3cqw;
+  font-weight: 700;
+  line-height: 1.57;
+  color: #bc9183;
+  letter-spacing: -0.035em;
+}
+.scene-six-frame .empathy-copy {
+  position: absolute;
+  top: 41.2%;
+  left: 9.7%;
+  width: 45%;
+  z-index: 2;
+  color: #f5f0ea;
+  font-size: 1.16cqw;
+  font-weight: 600;
+  line-height: 1.68;
+  letter-spacing: -0.035em;
+}
+.scene-six-frame .empathy-copy h2 {
+  font-size: 1.46cqw;
+  font-weight: 700;
+  line-height: 1.5;
+  margin-bottom: 2.2cqw;
+  white-space: nowrap;
+}
+.scene-six-frame .empathy-copy p { margin-bottom: 1.9cqw; white-space: nowrap; }
+.scene-six-frame .empathy-copy p:last-child { margin-bottom: 0; }
+.scene-six-frame mark { color: inherit; padding: 0 0.08em; }
+.scene-six-frame .sample-highlight,
+.scene-six-frame .rate-highlight {
+  background-color: transparent;
+  background-repeat: no-repeat;
+}
+.scene-six-frame .sample-highlight {
+  background-image: linear-gradient(#825447, #825447);
+  background-size: 100% 100%;
+}
+.scene-six-frame .rate-highlight {
+  background-image: linear-gradient(#a63d38, #a63d38);
+  background-size: 100% 100%;
+}
+.scene-six-frame .crowd-visual {
+  position: absolute;
+  left: 22.4%;
+  top: 20.6%;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 1;
+}
+.scene-six-frame .crowd-visual img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.scene-six-frame .crowd-base { opacity: 0; }
+.scene-six-frame .crowd-highlight { opacity: 1; }
+.scene-six-frame .film-frame {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 3;
+  pointer-events: none;
+}
+.scene-six-trigger.is-activated + .scene-six-frame .empathy-heading {
+  animation-play-state: running;
+}
+
+.scene-six-track .empathy-copy {
+  opacity: 0;
+  animation: scene-six-copy-appear 1s linear both;
+  animation-timeline: --scene-six-progress;
+  animation-range: contain 0% contain 100%;
+}
+.scene-six-track .crowd-base {
+  opacity: 0;
+  animation: scene-six-crowd-base-appear 1s linear both;
+  animation-timeline: --scene-six-progress;
+  animation-range: contain 0% contain 100%;
+}
+.scene-six-track .crowd-highlight {
+  opacity: 0;
+  animation: scene-six-crowd-highlight-appear 1s linear both;
+  animation-timeline: --scene-six-progress;
+  animation-range: contain 0% contain 100%;
+}
+.scene-six-track .sample-highlight {
+  background-size: 0 100%;
+  animation: scene-six-sample-highlight-appear 1s linear both;
+  animation-timeline: --scene-six-progress;
+  animation-range: contain 0% contain 100%;
+}
+.scene-six-track .rate-highlight {
+  background-size: 0 100%;
+  animation: scene-six-rate-highlight-appear 1s linear both;
+  animation-timeline: --scene-six-progress;
+  animation-range: contain 0% contain 100%;
+}
+
+@keyframes scene-six-heading-appear {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes scene-six-copy-appear {
+  0%, 19% { opacity: 0; }
+  27% { opacity: 1; }
+  100% { opacity: 1; }
+}
+@keyframes scene-six-crowd-base-appear {
+  0%, 19% { opacity: 0; }
+  27% { opacity: 1; }
+  62% { opacity: 1; }
+  74% { opacity: 0; }
+  100% { opacity: 0; }
+}
+@keyframes scene-six-crowd-highlight-appear {
+  0%, 62% { opacity: 0; }
+  74%, 100% { opacity: 1; }
+}
+@keyframes scene-six-sample-highlight-appear {
+  0%, 34% { background-size: 0 100%; }
+  43%, 100% { background-size: 100% 100%; }
+}
+@keyframes scene-six-rate-highlight-appear {
+  0%, 62% { background-size: 0 100%; }
+  74%, 100% { background-size: 100% 100%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .scene-six-frame .empathy-heading { animation: none; opacity: 1; }
+  .scene-six-frame .empathy-copy { opacity: 1; }
+  .scene-six-frame .crowd-base { opacity: 0; }
+  .scene-six-frame .crowd-highlight { opacity: 1; }
+  .scene-six-frame .sample-highlight,
+  .scene-six-frame .rate-highlight { background-size: 100% 100%; }
+}
